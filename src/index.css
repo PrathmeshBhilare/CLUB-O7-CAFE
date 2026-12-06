@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #173D32;
+  --color-orange: #A94F2D;
+  --color-mustard: #D4A640;
+  --color-ivory: #F1E9D9;
+  --color-espresso: #292720;
+  --color-sage: #84977B;
+
+  --font-display: "Bebas Neue", sans-serif;
+  --font-condensed: "Barlow Condensed", sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+    background-color: #F1E9D9;
+    color: #292720;
+  }
+
+  h1, h2, .font-display {
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 0.02em;
+  }
+
+  .font-condensed {
+    font-family: "Barlow Condensed", sans-serif;
+  }
+}
+
+/* Subtle botanical wallpaper motif inspired by Club O7 Cafe's patterned wall */
+.botanical-grid-bg {
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(23, 61, 50, 0.08) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Grass-wall texture accent inspired by the "I Love CLUB 07 CAFE" wall */
+.grass-accent-bg {
+  background-color: #173D32;
+  background-image:
+    radial-gradient(rgba(132, 151, 123, 0.16) 1px, transparent 1px),
+    radial-gradient(rgba(212, 166, 64, 0.06) 1px, transparent 1px);
+  background-size: 16px 16px, 28px 28px;
+  background-position: 0 0, 8px 8px;
+}
+
+/* Custom thin scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F1E9D9;
+}
+::-webkit-scrollbar-thumb {
+  background: #84977B;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #173D32;
+}
